@@ -2,9 +2,6 @@
 
 A comprehensive enterprise-grade task management platform built with the MERN stack, similar to Asana, Monday.com, or ClickUp. Features organization management, project tracking, advanced task management, analytics dashboards, and real-time notifications.
 
-<img width="1200" height="840" alt="Vite-React-TS-07-19-2025_05_44_AM" src="https://github.com/user-attachments/assets/c48af11b-edec-4e4e-bea5-75ea821509de" />
-
-
 ## Features
 
 ### 🏢 **Organization Management**
@@ -271,3 +268,4 @@ mern-task-manager/
     package.json
     vite.config.ts
 ```
+# task-management
